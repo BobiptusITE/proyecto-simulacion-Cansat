@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anexos - Proyecto CanSat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="bg-gray-800 border-gray-700">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="index.html" class="flex items-center space-x-3">
+        <span class="self-center text-2xl font-semibold whitespace-nowrap text-white">Proyecto CanSat</span>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-600" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Abrir menú principal</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-700 rounded-lg bg-gray-800 md:flex-row md:space-x-8 md:mt-0 md:border-0 md:bg-gray-800">
+        <li>
+          <a href="index.html" class="block py-2 px-3 text-white bg-blue-700 rounded md:bg-transparent md:text-blue-500 md:p-0" aria-current="page">Inicio</a>
+        </li>
+        <li>
+          <a href="proyecto.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Investigacion y marco teorico</a>
+        </li>
+        <li>
+          <a href="diseno_construccion.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Diseño y Construcción</a>
+        </li>
+        <li>
+          <a href="software.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Software</a>
+        </li>
+        <li>
+          <a href="documentacion.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Anexos</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <main class="container page-content">
+        <h2>El Proyecto</h2>
+
+        <article id="resumen">
+            <h3>&nbsp; &nbsp; &nbsp;Introducción</h3>
+            <p>&nbsp; &nbsp; &nbsp;En este proyecto se busca implementar un microcontrolador e integrar hardware y software para el desarrollo de un dispositivo CanSat y todo lo que conlleva su lanzamiento. Abordamos la problemática de la contaminación ambiental, por lo tanto, nuestro CanSat está enfocado  en la obtención de algunas variables atmosféricas, por ejemplo, temperatura y CO. Como estudiantes,  buscamos principalmente que los datos obtenidos sean coherentes, confiables y de la mayor calidad posible, dado que es importante garantizar la validez de los datos para su posterior análisis en cualquier tipo de proyecto que utilice datos obtenidos a través de sistemas programables.
+            <br>
+            &nbsp; &nbsp; &nbsp;Para garantizar la calidad de los datos, se hará un análisis de datos atmosféricos de diversas fuentes confiables para comparar nuestros resultados con los parámetros reales de dichas fuentes con la finalidad de medir la eficacia de la lectura de nuestro CanSat. Por otra parte, se realiza una planeación detallada que abarca el diseño del CanSat, diseño de Hardware, incluyendo el Sistema de Comunicación, diseño de Software y se definen roles para cada integrante del equipo, lo que facilita la distribución y ejecución de las actividades. 
+            Como resultado, esperamos que los datos que obtengamos del CanSat sean lo suficientemente acertados en relación con los datos de otras fuentes. También, que todo los componentes funcionen correctamente, desde el lanzamiento, comunicación, resistencia del dispositivo, etc. hasta su caída libre.
+            <br>
+            &nbsp; &nbsp; &nbsp;El proyecto, contribuirá a nuestro aprendizaje, en diversos campos, ya que para construir el CanSat se requiere de diversas habilidades y roles dentro del equipo como programación, circuitos eléctricos, planificación de proyectos, integración mecánica, trabajo en equipo y resolución de problemas en la vida real.
+            </p>
+        </article>
+
+        <article id="hipotesis">
+            <h3>&nbsp; &nbsp; &nbsp;Hipótesis</h3>
+            <p>&nbsp; &nbsp; &nbsp;El CanSat es un dispositivo pequeño del tamaño de una lata de soda, en el que se integran diferentes componentes electrónicos simulando las funciones de un satélite real, dado que puede transmitir datos permitiendo su recolección y análisis durante el vuelo. Mediante la construcción de un CanSat podemos integrar fundamentos de programación, electrónica, diseño estructural, telemetría, análisis de datos, entre otros, para adquirir conocimientos en el área de ingeniería y tecnología, lo que contribuye a la formación académica de los estudiantes.
+            <br>
+            &nbsp; &nbsp; &nbsp;Actualmente existen problemas relacionados a la contaminación ambiental, estos continúan incrementando, especialmente los gases contaminantes en las zonas urbanas que afectan a la salud pública y ambiental. Un ejemplo de ello es en la localidad Ensenada, donde nuestra escuela se encuentra en punto crítico al tener cerca una pista de aterrizaje de avionetas, un planta tratadora de aguas residuales e industrias de manufactura. Por esto mismo, este proyecto busca desarrollar un CanSat equipado con sensores como el MQ-135 que pueda medir variables atmosféricas como el monóxido de carbono (CO), para contribuir con el monitoreo ambiental. Para garantizar la calidad de los datos, se hará un análisis de datos atmosféricos de diversas fuentes confiables para comparar nuestros resultados con los parámetros reales de dichas fuentes con la finalidad de medir la precisión  de la lectura de nuestro CanSat, lo que permitirá saber si es una herramienta de monitoreo ambiental accesible y funcional.
+            <br>
+            &nbsp; &nbsp; &nbsp;Para el desarrollo del dispositivo CanSat se implementa una metodología experimental donde se integra software y hardware con tecnología Arduino. Por otra parte, se realiza una planeación detallada que abarca el diseño del CanSat, diseño de Hardware, incluyendo el Sistema de Comunicación, diseño de Software y se definen roles para cada integrante del equipo, lo que facilita la distribución y ejecución de las actividades. Después, se lleva a cabo un análisis cuantitativo comparado con los datos obtenidos del CanSat y de fuentes oficiales como SINAICA o Weather.com , para evaluar la precisión de nuestro sistema, midiendo el porcentaje de coincidencia entre el dispositivo CanSat y datos oficiales. </p>
+        </article>
+
+        <article id="objetivos">
+            <h3>&nbsp; &nbsp; &nbsp;Objetivo general</h3>
+            <p>&nbsp; &nbsp; &nbsp;Construir un CanSat (satélite enlatado) equipado con sensores basados en tecnología Arduino, para evaluar en tiempo real la calidad del aire en zonas urbanas de Ensenada, mediante la obtención de datos que contribuyan a la difusión de la información.</p>
+            <h4>&nbsp; &nbsp; &nbsp;Objetivos específicos</h4>
+            <ul>
+                <li>Desarrollar un sistema de datos basado en Arduino para recopilar, procesar y transmitir en tiempo real los datos de los sensores a una plataforma en línea.</li>
+                <li>Integrar sensores de CO, temperatura y altitud en un CanSat para medir y analizar la concentración de contaminantes en el aire de Ensenada.</li>
+                <li>Diseñar la estructura física del CanSat, asegurando su resistencia, ligereza y capacidad para albergar y proteger los componentes electrónicos durante el lanzamiento y la operación.</li>
+                <li>Implementar un sistema de transmisión de datos inalámbrico para enviar los datos recopilados por el CanSat a una estación terrestre para su posterior análisis y visualización.</li>
+                <li>Crear una plataforma en línea accesible para visualizar y analizar los datos de calidad del aire recopilados por el CanSat, permitiendo a las autoridades locales y al público en general acceder a información elevante</li>
+                <li>Evaluar el rendimiento del CanSat en condiciones reales de operación, validando la precisión de los sensores, la eficiencia de la transmisión de datos y la fiabilidad general.</li>
+            </ul>
+        </article>
+
+        <article id="justificacion">
+            <h3>&nbsp; &nbsp; &nbsp;Justificación</h3>
+            <p></p>
+            <h4>Planteamiento del Problema</h4>
+            <p>&nbsp; &nbsp; &nbsp;El problema de la contaminación del aire en nuestro entorno es causado por diferentes fuentes, entre las cuales podemos mencionar la actividad industrial, la agricultura intensiva,  el aeropuerto de la Base militar Cipres, la Planta de Tratamiento de Aguas Residuales, además del crecimiento del tráfico y la urbanización, siendo todas ellas generadoras de gases contaminantes y de efecto invernadero. De continuar así este problema, las consecuencias incluyen afectaciones  en el bienestar y la salud pública debido al brote de enfermedades respiratorias, fuertes daños a los ecosistemas y  su biodiversidad, disminución considerable de la calidad del aire y por ende de la calidad de vida, afectaciones económicas en sectores como la agricultura y la salud, además contribuir al cambio climático con alteraciones en la temperatura y aumentando la frecuencia de incendio forestales que a su vez agravan aún más la contaminación atmosférica.</p>
+            <h4>Estudios</h4>
+            <p>&nbsp; &nbsp; &nbsp;De acuerdo con Navarro (2024) en un informe reciente del Instituto de Investigaciones Oceanológicas (IIO) de la Universidad Autónoma de Baja California (UABC), la calidad del aire en Ensenada ha sido monitoreada utilizando un equipo de muestreo de aerosoles certificado por la Agencia de Protección Ambiental de Estados Unidos (EPA). Este estudio encontró que la contaminación del aire en la zona urbana de Ensenada se debe principalmente a eventos como incendios y actividades humanas, lo que resulta en concentraciones significativas de partículas PM10. Estos estudios resaltan la importancia de monitorear y abordar la contaminación del aire para proteger la salud pública y el medio ambiente.
+            </p>
+            <h4>Solución</h4>
+            <p>&nbsp; &nbsp; &nbsp;Por lo tanto, se desarrollará un nanosatelite CanSat para monitorear la calidad del aire en Ensenada. Este dispositivo será lanzado sobre áreas urbanas para recopilar datos en tiempo real, lo que puede ser especialmente útil para identificar áreas críticas y proponer soluciones efectivas. El CanSat estará equipado con sensores para medir el gas contaminante como CO, proporcionando una visión detallada de la contaminación en diferentes zonas de la ciudad.
+            Los datos recopilados serán transmitidos a una plataforma en línea para su visualización y análisis. Esto permitirá a las autoridades locales tomar medidas informadas para reducir la contaminación del aire y mejorar la salud pública. Además, el uso de tecnologías como Arduino facilitará la integración de sensores y la transmisión de datos, haciendo que el sistema sea accesible y fácil de operar.
+</p>
+        </article>
+
+        <article id="marco-teorico">
+            <h3>&nbsp; &nbsp; &nbsp;Marco teórico</h3>
+            <h4>Microcontroladores</h4>
+            <p><strong>Introducción a los microcontroladores:</strong><br>
+            &nbsp; &nbsp; &nbsp;Un microcontrolador es un sistema integrado en un solo chip que incluye una unidad de procesamiento, memoria y periféricos de entrada/salida. Su principal característica es la capacidad de realizar tareas específicas de manera autónoma, lo que lo distingue de los microprocesadores, que requieren componentes externos para funcionar. Según Palacios, Remiro y López (2016), los microcontroladores son ampliamente utilizados en sistemas embebidos debido a su versatilidad y bajo costo.</p>
+            <p><strong>Arquitectura y funcionamiento general:</strong><br>
+            &nbsp; &nbsp; &nbsp;La arquitectura de los microcontroladores puede clasificarse principalmente en dos tipos: Harvard y Von Neumann. La arquitectura Harvard permite separar las memorias de datos e instrucciones, lo que mejora la velocidad de procesamiento. Por otro lado, la arquitectura Von Neumann utiliza una única memoria para datos e instrucciones, lo que simplifica el diseño pero puede ser menos eficiente, según Valdés Pérez y Pallás Areny (2005).<br><br>
+            Componentes principales:
+            <li>CPU (unidad central de procesamiento):Responsable de ejecutar instrucciones y controlar el flujo del programa.</li>
+            <li>Memoria:Incluye memoria RAM (datos temporales)y ROM/FLASH(almacenamiento permanente).</li>
+            <li>Periféricos:Temporizadores, conversores analogicos/digitales (A/D),comparadores analogicos.</li>
+            <li>Interfaces de Entrada/Salida:Permiten la comunicación con sensores y actuadores externos.</li>
+</p>
+            <p><strong>Aplicaciones de los microcontroladores en sistemas embebidos:</strong><br>
+            &nbsp; &nbsp; &nbsp;Los microcontroladores son esenciales en sistemas embebidos debido a su capacidad para realizar funciones específicas con eficiencia.Una de las aplicaciones más destacadas es la integración con sensores, que permite capturar datos del entorno y procesarlos en tiempo real. Por ejemplo, en aplicaciones de IoT, los microcontroladores se utilizan para leer datos de sensores de temperatura, humedad o movimiento, y tomar decisiones basadas en esa información. Esto es especialmente útil en sistemas de automatización industrial o domótica, donde la interacción con sensores y actuadores es crucial para el funcionamiento eficiente del sistema, como se describe en Inzunza González (2016).</p>
+
+            <h4>Sensores</h4>
+            <p><strong>Tipo de sensores:</strong>
+            <li>Sensor BMP280 (Barométrico y de Temperatura)
+            Definición y características: Es un sensor de presión barométrica y temperatura de alta precisión. Utiliza comunicación I2C o SPI. Función: Se emplea para medir la presión atmosférica y estimar la altitud en proyectos meteorológicos o de navegación. Clasificación: Sensor de presión y temperatura; se comunica mediante I2C o SPI con el microcontrolador.</li>
+            <li>Módulo GPS
+            Definición y características: Un receptor de señales satelitales que proporciona coordenadas geográficas (latitud, longitud, altitud) y datos de tiempo. Función: Se utiliza en proyectos de geolocalización, navegación y rastreo de objetos o vehículos. Clasificación: Sensor de posicionamiento global; comunicación por UART o I2C.</li>
+            <li>Sensor MQ-135
+            Definición y características: Un sensor de gas que detecta una variedad de gases nocivos en el aire como amoníaco (NH₃), óxidos de nitrógeno (NOₓ), alcohol, benceno, humo y dióxido de carbono (CO₂). Su sensibilidad varía según el gas y la concentración. Función: Se utiliza en sistemas de monitoreo de calidad del aire, detección de gases contaminantes en interiores o exteriores, y aplicaciones medioambientales. Clasificación: Sensor de calidad del aire; comunicación mediante salida analógica y digital.</li>
+            <li>Módulo Micro SD
+            Definición y características: Un módulo que permite la lectura y escritura de datos en tarjetas microSD, facilitando el almacenamiento externo para microcontroladores. Opera típicamente a 3.3V y se comunica mediante el protocolo SPI. Función: Se utiliza para guardar datos de sensores, registros de eventos, archivos de texto o audio en proyectos de electrónica y sistemas embebidos. Clasificación: Módulo de almacenamiento externo; comunicación por SPI.</li></p>
+            <p><strong>Aplicación de los datos:</strong><br>
+            &nbsp; &nbsp; &nbsp;De acuerdo con el Instituto Nacional del Cambio climático (INECC) los datos obtenidos durante el proceso de monitorización de datos atmosféricos pueden ser utilizados para informar y prevenir a la población sobre los niveles de contaminación y sus posibles riesgos además de proporcionar información inmediata para la activación o desactivación de alertas o procedimientos de emergencia. También sirven para evaluar el cumplimiento de las Normas Oficiales Mexicanas (NOM) de salud ambiental. Cuantificar los niveles de exposición de la población a la contaminación del aire ambiente. Así como para evaluar y dar seguimiento a las estrategias de gestión de la calidad del aire.
+</p>
+            <p><strong>Integración de sensores:</strong><br>
+            &nbsp; &nbsp; &nbsp;La integración de sensores es un proceso en el que se combinan datos de diversas fuentes, en este caso otros sensores, para crear un solo sistema. Esto facilita la comprensión de diferentes entornos. La integración de múltiples sensores, se encuentra presente en diversos aspectos de nuestra vida cotidiana, como en automóviles, electrodomésticos inteligentes y, en relación a este proyecto, en tecnologías de monitoreo ambiental.<br>
+            &nbsp; &nbsp; &nbsp;Cuando se lleva a cabo la integración de sensores hay diferentes aspectos a tomar en cuenta: sincronización de datos, algoritmos de fusión de sensores, redundancia, confiabilidad e interfaz hombre-máquina. (FasterCapital).
+</p>
+
+            <h4>&nbsp; &nbsp; &nbsp;Satélite CANSAT</h4>
+            <p><strong>Objetivo y propósito:</strong><br>
+            &nbsp; &nbsp; &nbsp;El satélite CANSAT, es un dispositivo que tiene como finalidad simular un satélite real por medio de la aplicación de componentes, software y hardware, de uso comercial. Su propósito es con fines educativos, que los alumnos o quien se proponga a desarrollar este dispositivo pueda llevar a cabo la gestión del proyecto, desde su planeación hasta el despegue. También, involucra la recolección de datos, su procesamiento e interpretación para poder mostrar los resultados obtenidos. El objetivo de un CANSAT, dependerá de los desarrolladores del proyecto, ya que pueden ser enfocados a diferentes resultados, por ejemplo, para medir valores atmosféricos, diseño para evaluar la resistencia de impacto, controlar el descenso, entre otros. (Universidad Nacional Autónoma de México (UNAM)).
+            </p>
+            <p><strong>Aplicaciones tecnológicas del CANSAT:</strong><br>
+            &nbsp; &nbsp; &nbsp;Dentro de las aplicaciones tecnológicas que el Cansat utiliza para el monitoreo ambiental podemos enumerar las siguientes:
+            <li>Recepción y procesamiento de datos: Utilizando un software como Python para poder recibir la información de los sensores transmitidas por el Cansat y al mismo tiempo almacenarlos dentro de una base de datos como PostgreSQL o SQLite para su posterior análisis.</li>
+            <li>Visualización y análisis de datos: Utilizando lenguajes de programación como procesing que nos ayuden a visualizar en tiempo real de una forma gráfica los diferentes registros que se obtienen duramente el lanzamiento del CanSat. Así mismo la integración de análisis estadísticos para la presentación de los datos.</li>
+            <li>Modelo y generación de Reportes sobre datos obtenidos: Con los datos obtenidos es posible generar informes en los cuales se puedan mostrar los diferentes cambios o registros que se obtienen por cada lanzamiento, dándonos así una idea de cuales son las variables que intervienen y poder tomar decisiones futuras gracias a dichos datos.</li></p>
+            <p><strong>Tipos de sistemas de monitoreo ambiental:</strong><br>
+            &nbsp; &nbsp; &nbsp;A través de la literatura revisada, podemos notar que existen diversos tipos de sistemas destinados a la monitorización del ambiente sin embargo podemos dividirlos en dos grandes categorías.
+            <li>Sistemas de Monitoreo Ambiental de Interiores: Trabajos como los de Mendoza et al (2022) y Avendaño et al (2019) nos presentan iniciativas para poder lograr una monitorización ambiental en interiores debido a que muchos de los contaminantes según Avendaño et al (2019) vienen de fuentes como la industria, los transportes públicos y las calefacciones. El trabado de Mosquera (2023) señala claramente que “Estos contaminantes pueden provenir de fuentes como productos de limpieza, alfombras, pesticidas, humidificadores, aires acondicionados, moho, etc.”. Este tipo de monitoreo se vale de dispositivos de carácter estático como placas programables arduino o Raspberry Pi.</li>
+            <li>Sistemas de Monitoreo Ambiental de Exteriores: Este tipo de sistemas se centran más en medir la calidad del aire en entornos abiertos principalmente de carácter urbano, los cuales se centran principalmente en las emisiones de gases contaminantes producidos por el ámbito urbano. Este tipo de escenario obliga a implementar diferentes métodos de monitorización, uno de los es el Cansat que es de carácter dinámico. Además trabajos como el de Carranco et al (2017)  y Ordóñez et al (2020) demuestran cómo el uso de de redes inalámbricas de sensores o WSN nos pueden ayudar a monitorizar ambiente abiertos en ciudades.</li></p>
+        </article>
+
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ITE Ensenada. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Proyecto CanSat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="bg-gray-800 border-gray-700">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="index.html" class="flex items-center space-x-3">
+        <span class="self-center text-2xl font-semibold whitespace-nowrap text-white">Proyecto CanSat</span>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-600" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Abrir menú principal</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-700 rounded-lg bg-gray-800 md:flex-row md:space-x-8 md:mt-0 md:border-0 md:bg-gray-800">
+        <li>
+          <a href="index.html" class="block py-2 px-3 text-white bg-blue-700 rounded md:bg-transparent md:text-blue-500 md:p-0" aria-current="page">Inicio</a>
+        </li>
+        <li>
+          <a href="proyecto.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Investigacion y marco teorico</a>
+        </li>
+        <li>
+          <a href="diseno_construccion.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Diseño y Construcción</a>
+        </li>
+        <li>
+          <a href="software.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Software</a>
+        </li>
+        <li>
+          <a href="documentacion.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Anexos</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Innovación Aeroespacial a Pequeña Escala</h2>
+            <p>En este proyecto se busca implementar un microcontrolador e integrar hardware y software para el desarrollo de un dispositivo CanSat y todo lo que conlleva su lanzamiento. El CanSat es un satélite en miniatura que simula las funciones de un satélite real, permitiendo a los estudiantes experimentar con tecnologías aeroespaciales de forma práctica y accesible. Este proyecto es una excelente oportunidad para aprender sobre ingeniería, programación y sistemas de control en un entorno realista.</p>
+            </p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="accesos-rapidos">
+            <h2>Explora Nuestro Trabajo</h2>
+            <div class="grid-accesos">
+                <div class="acceso-item">
+                    <img src="icono1.PNG" alt="Icono El Proyecto" class="acceso-icon">
+                    <h3><a href="proyecto.html">Investigacion y marco teorico</a></h3>
+                    <p>Descubre los antecedentes, objetivos y la justificación de nuestra misión CanSat.</p>
+                </div>
+                <div class="acceso-item">
+                    <img src="icono2.PNG" alt="Icono Diseño y Construcción" class="acceso-icon">
+                    <h3><a href="diseno_construccion.html">Diseño y Construcción</a></h3>
+                    <p>Los detalles técnicos del diseño y la manufactura del CanSat y su lanzador.</p>
+                </div>
+                <div class="acceso-item">
+                    <img src="icono3.PNG" alt="Icono Software" class="acceso-icon">
+                    <h3><a href="software.html">Software</a></h3>
+                    <p>La arquitectura, lenguajes y desarrollo del software que da vida a nuestro CanSat.</p>
+                </div>
+                <div class="acceso-item">
+                    <img src="icono4.PNG" alt="Icono Documentación" class="acceso-icon">
+                    <h3><a href="documentacion.html">Anexos</a></h3>
+                    <p>Ligas a los simuladores</p>
+                </div>
+            </div>
+        </section>
+
+        </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ITE Ensenada. Todos los derechos reservados.</p>
+            <p>Proyecto CanSat - Documentación Web</p>
+        </div>
+    </footer>
+</body>
+</html>

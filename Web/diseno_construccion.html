@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anexos - Proyecto CanSat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="bg-gray-800 border-gray-700">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="index.html" class="flex items-center space-x-3">
+        <span class="self-center text-2xl font-semibold whitespace-nowrap text-white">Proyecto CanSat</span>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-600" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Abrir menú principal</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-700 rounded-lg bg-gray-800 md:flex-row md:space-x-8 md:mt-0 md:border-0 md:bg-gray-800">
+        <li>
+          <a href="index.html" class="block py-2 px-3 text-white bg-blue-700 rounded md:bg-transparent md:text-blue-500 md:p-0" aria-current="page">Inicio</a>
+        </li>
+        <li>
+          <a href="proyecto.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Investigacion y marco teorico</a>
+        </li>
+        <li>
+          <a href="diseno_construccion.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Diseño y Construcción</a>
+        </li>
+        <li>
+          <a href="software.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Software</a>
+        </li>
+        <li>
+          <a href="documentacion.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Anexos</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <main class="container page-content">
+        <h2>Diseño y Construcción Detallada</h2>
+
+        <article id="diseno-lanzador">
+            <h3>&nbsp; &nbsp; &nbsp;Diseño del Lanzador</h3>
+            <p>&nbsp; &nbsp; &nbsp;Para el lanzamiento del CanSat se tiene pensado realizar dos pruebas, la primera, lanzar el dispositivo desde un edificio (Segundo o tercer piso) de las instalaciones del Instituto para poder verificar la lectura de los datos sin intervención de químicos. La segunda, es con un lanzador tipo bazuca donde esperamos alcanzar > 50 m. Dado que en este último se utilizará desodorante en aerosol como químico para la combustión,  es importante que podamos verificar la efectividad de los datos obtenidos disminuyendo los factores que puedan alterar los resultados, por esto mismo se optó por el lanzamiento por caída libre. 
+            Materiales
+            <li>1 pvc reforzado 12.5 cm (o 4”) de diámetro y 75 cm largo.</li>
+            <li>1 pvc reforzado 7.5 cm (o 3”) de diámetro y  90 cm largo</li>
+            <li>1 cople de 12.5 (4”)  cm</li>
+            <li>1 tapón pvc 12.5 cm diámetro.</li>
+            <li>1 reductor de 12.5 cm  a 7.5 cm</li>
+            <li>1 encendedor con varilla metálica larga.</li>
+            <li>1 desodorante aerosol.</li>
+            <li>1 Adhesivo para PVC</li>
+            <li>1 Válvula.</li>
+            <li>1 Alambre 30cm.</li>
+            <li>1 Adhesivo epóxico.</li>
+            </p>
+            <img src="lanzador1.PNG" alt="Icono El Proyecto">
+            <p><em>Partes del lanzador</p>
+            <img src="lanzador2.PNG" alt="Icono El Proyecto">
+            <p>Medidas del lanzador</p>
+            <img src="lanzador3.PNG" alt="Icono El Proyecto">
+            <p>Alambre en tubo lanzador</p></em>
+        </article>
+        <article id="diseno-cansat">
+            <h3>&nbsp; &nbsp; &nbsp;Diseño del CanSat</h3>
+            <p></p>
+            <h4>Estructura Principal</h4>
+            <p>
+            <li>Materiales: Plástico impreso en 3D (3 mm de grosor), material específico que se utilizó, plástico ABS.</li>
+            <li>Medidas: Altura de 12 cm y diámetro de 6.6 cm.</li>
+            <li>Cilindro de Aluminio: El CanSat tiene un cilindro de plástico con 0.125 pulgadas de grosor, 12 cm de altura y 6.6 cm de diámetro.</li>
+            <li>Anillos Intermedios:  Anillos intermedios para soportar los componentes electrónicos, que pueden ser de aluminio o plástico.</li>
+            <li>Placas de Extremos: Las placas circulares en los extremos del cilindro protegen los componentes internos con 6.6 cm de diámetro.</li>
+            </p>
+            <img src="cansat1.PNG" alt="Icono El Proyecto">
+            <p><em>Prototipo de Cansat</p></em>
+            </article>
+
+        <article id="seleccion-hardware">
+            <h3>&nbsp; &nbsp; &nbsp;Selección de Hardware</h3>
+            <p></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Componente</th>
+                        <th>Modelo/Especificación</th>
+                        <th>Justificación de Selección</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Microcontrolador</td>
+                        <td>Arduino</td>
+                        <td>Necesario para procesar la informcion</td>
+                    </tr>
+                    <tr>
+                        <td>Sensor de gases</td>
+                        <td>MQ-135</td>
+                        <td>Monitoreo de la calida del aire</td>
+                    </tr>
+                    <tr>
+                        <td>Lector Micro SD</td>
+                        <td>Micro SD</td>
+                        <td>Almacenamiento de datos y lectura de archivos</td>
+                    </tr>
+                    <tr>
+                        <td>Bateria</td>
+                        <td>Alcalina 9V</td>
+                        <td>Fuente de energia portatil</td>
+                    </tr>
+                    <tr>
+                        <td>Sensor de temperatura</td>
+                        <td>BMP280</td>
+                        <td>Aplicaciones meteorológicas y monitoreo ambiental</td>
+                    </tr>
+                    </tbody>
+            </table>
+        </article>
+
+        <article id="seleccion-comunicacion">
+            <h3>&nbsp; &nbsp; &nbsp;Selección del Sistema de Comunicación</h3>
+            <p>&nbsp; &nbsp; &nbsp;El módulo NRF24L01 ha sido seleccionado como sistema de comunicación para el CanSat debido a su capacidad de transmisión bidireccional, bajo consumo energético y excelente relación alcance/velocidad. Este módulo opera en la banda ISM de 2.4 GHz y permite establecer enlaces inalámbricos eficientes sin necesidad de licencia, lo que lo hace ideal para proyectos educativos, experimentales y de prototipado. Su capacidad para manejar múltiples dispositivos a través de direcciones únicas y canales configurables permite implementar redes de comunicación más complejas y escalables.<br>
+            &nbsp; &nbsp; &nbsp;Una de las principales ventajas del NRF24L01 es su alta tasa de transmisión (hasta 2 Mbps) combinada con un consumo energético muy bajo en comparación con otros módulos de su categoría. Además, su soporte para técnicas de verificación de errores y retransmisión automática aumenta significativamente la fiabilidad de los datos enviados, lo que resulta fundamental en el contexto de un experimento como el CanSat, donde se monitorean parámetros como temperatura, presión o aceleración durante el descenso.<br>
+            &nbsp; &nbsp; &nbsp;Aunque existen alternativas como el FS1000A o tecnologías más avanzadas como LoRa o XBee, el NRF24L01 ofrece un balance ideal entre rendimiento, facilidad de implementación y bajo costo. Esta elección permite al equipo desarrollar un sistema de comunicación robusto, eficiente y con posibilidades de personalización, fortaleciendo también el aprendizaje práctico en aspectos como configuración de redes inalámbricas, sincronización y manejo de errores. En resumen, el NRF24L01 representa una solución potente, accesible y educativa para la transmisión de telemetría en proyectos tipo CanSat.
+            </p>
+            <img src="nrf02.jpg" alt="Icono El Proyecto">
+            <p><em>Modulo NRF24L01</p></em>
+            <img src="nrf01.PNG" alt="Icono El Proyecto">
+            <p><em>Conectado a Arduino</p></em>
+            </article>
+        </article>
+
+        <article id="construccion-lanzador">
+            <h3>&nbsp; &nbsp; &nbsp;Construcción del Lanzador</h3>
+            <p>&nbsp; &nbsp; &nbsp;Una vez reunidos todos los materiales y sus medidas correspondientes, se procede a la construcción del lanzador.
+            <li>Se lijan todas las partes que irán ensambladas y donde se colocará adhesivo.</li>
+            <li>Posteriormente, se procede a perforar con un taladro el tubo lanzador, los puntos ubicados en forma de cruz. Una vez hechos, se insertan los alambres que detendrán el dispositivo para que no pase a la cámara. Al cortarlos se realiza un doblez para que no se salgan en la manipulación.</li>
+            <li>Después, se coloca pegamento para pvc en un extremo del lanzador, en cople y cople reductor que va al lanzador para su ensamble.</li>
+            <li>Luego, colocamos el adhesivo epóxico en cada uno de los orificios de donde sale el alambre. Una vez terminado dejar secar y evitar su manipulación.</li>
+            <li>En el tubo lanzador, con el taladro, se realizan dos orificios, uno para el encendedor (a la mitad) y otro para la válvula cercana a la base.</li>
+            <li>Se coloca adhesivo epóxico alrededor del orificio para la válvula para evitar fugas de aire y rápidamente se colocan las piezas de la válvula.</li>
+            <li>Al tubo lanzador le enrollamos cinta aislante en los puntos de los alambres (una vez seco el adhesivo).Se procede a colocar adhesivo para pvc en las partes a ensamblar del tubo lanzador y la cámara.</li>
+            <li>Ahora, insertamos el encendedor con varilla metálica y verificando que quede por dentro de la cámara a la mitad ( la punta no toca la pared del tubo). Por último, alrededor colocamos una cantidad suficiente de pegamento epoxico para que al secarse quede inmovilizado.</li>
+            </p>
+            <img src="mat01.PNG" alt="Icono El Proyecto">
+            <p><em>Materiales</p></em>
+            <img src="mat02.PNG" alt="Icono El Proyecto">
+            <p><em>Lanzador terminado</p></em>
+            </article>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ITE Ensenada. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

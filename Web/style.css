@@ -1,0 +1,266 @@
+/* Reseteo básico y fuentes */
+body, h1, h2, h3, h4, p, ul, li, table {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* Considerar fuentes más modernas como Open Sans, Lato, Roboto */
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+/* Encabezado y Navegación */
+header {
+    background: #333; /* Azul oscuro tecnológico: #0a2342; */
+    color: #fff;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: #0779e4 3px solid; /* Un azul más vibrante para el acento */
+}
+
+header h1 {
+    float: left;
+    font-size: 1.8em;
+}
+
+header nav {
+    float: right;
+    margin-top: 10px;
+}
+
+header ul {
+    list-style: none;
+}
+
+header li {
+    display: inline;
+    padding: 0 20px 0 20px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1em;
+}
+
+header a:hover {
+    color: #0779e4; /* Color de acento al pasar el mouse */
+}
+
+/* Hero Section (Página de Inicio) */
+#hero {
+    min-height: 400px;
+    background: #0a2342; /* Color de fondo oscuro para el hero */
+    color: #fff;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+#hero h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+#hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #0779e4; /* Azul de acento */
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 1.2em;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #0056b3; /* Un poco más oscuro al pasar el mouse */
+}
+
+/* Secciones principales */
+main {
+    padding: 20px 0;
+}
+
+.page-content {
+    background-color: #fff;
+    padding: 30px;
+    margin-top: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.page-content h2, .page-content h3, .page-content h4 {
+    color: #0a2342; /* Títulos en azul oscuro */
+    margin-bottom: 10px;
+}
+.page-content h2 { margin-top: 0; font-size: 2.2em; border-bottom: 2px solid #f4f4f4; padding-bottom:10px; margin-bottom: 20px;}
+.page-content h3 { font-size: 1.8em; margin-top: 30px; }
+.page-content h4 { font-size: 1.4em; margin-top: 20px; color: #333; }
+
+
+article {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px dotted #ccc;
+}
+article:last-child {
+    border-bottom: none;
+}
+
+article p, article ul, article table {
+    margin-bottom: 15px;
+}
+
+article ul {
+    list-style-position: inside;
+    padding-left: 20px;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px 0;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Estilos para tablas (ej. hardware) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background-color: #eef; /* Un fondo claro para las cabeceras */
+}
+
+/* Accesos Rápidos (Página de Inicio) */
+#accesos-rapidos {
+    text-align: center;
+    padding: 40px 0;
+}
+
+#accesos-rapidos h2 {
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    color: #0a2342;
+}
+
+.grid-accesos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Grid responsivo */
+    gap: 20px;
+}
+
+.acceso-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.acceso-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.acceso-item img.acceso-icon { /*Placeholder, you'd use actual icons */
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+    background-color: #eee; /* Simula un icono */
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.acceso-item h3 a {
+    color: #0779e4;
+    text-decoration: none;
+}
+.acceso-item h3 a:hover {
+    text-decoration: underline;
+}
+
+/* Fragmentos de código */
+pre {
+    background-color: #282c34; /* Fondo oscuro para código */
+    color: #abb2bf; /* Texto claro */
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto; /* Para scroll horizontal si el código es largo */
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9em;
+}
+
+/* Galería simple */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+.gallery img {
+    max-width: 200px; /* Ajusta según necesites */
+    height: auto;
+    border: 2px solid #ddd;
+}
+
+
+/* Pie de Página */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 30px;
+}
+
+/* Media Queries para Responsividad (Ejemplo básico) */
+@media(max-width: 768px) {
+    header h1, header nav {
+        float: none;
+        text-align: center;
+        width: 100%;
+    }
+    header nav ul li {
+        display: block;
+        padding: 10px 0;
+    }
+    #hero h2 {
+        font-size: 2em;
+    }
+    .grid-accesos {
+        grid-template-columns: 1fr; /* Una columna en móviles */
+    }
+    .container {
+        width: 95%;
+    }
+}

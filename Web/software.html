@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anexos - Proyecto CanSat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="bg-gray-800 border-gray-700">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="index.html" class="flex items-center space-x-3">
+        <span class="self-center text-2xl font-semibold whitespace-nowrap text-white">Proyecto CanSat</span>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-600" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Abrir menú principal</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-700 rounded-lg bg-gray-800 md:flex-row md:space-x-8 md:mt-0 md:border-0 md:bg-gray-800">
+        <li>
+          <a href="index.html" class="block py-2 px-3 text-white bg-blue-700 rounded md:bg-transparent md:text-blue-500 md:p-0" aria-current="page">Inicio</a>
+        </li>
+        <li>
+          <a href="proyecto.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Investigacion y marco teorico</a>
+        </li>
+        <li>
+          <a href="diseno_construccion.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Diseño y Construcción</a>
+        </li>
+        <li>
+          <a href="software.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Software</a>
+        </li>
+        <li>
+          <a href="documentacion.html" class="block py-2 px-3 text-white rounded hover:bg-gray-700 md:hover:bg-transparent md:border-0 md:hover:text-blue-500 md:p-0">Anexos</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <main class="container page-content">
+        <h2>Software, Lenguajes y Desarrollo</h2>
+
+        <article id="software-lenguajes">
+            <h3>&nbsp; &nbsp; &nbsp;Software, lenguajes adecuados para el proyecto</h3>
+            <p>&nbsp; &nbsp; &nbsp;A continuación se presenta el prototipo del software con datos simulados con el cual podemos obtener gráficas en tiempo real para que se muestran los datos que está obteniendo el CanSat durante el lanzamiento.<br>
+            &nbsp; &nbsp; &nbsp;El siguiente código simula el que se estará ejecutando desde la estación terrestre, el cual estará recibiendo los datos por puerto serial para poder capturar y graficar los datos.</p>
+            </article>
+
+        <article id="backend">
+            <h3>Codigo en Computadora</h3>
+            <p><img src="code01.PNG" alt="Icono El Proyecto">
+            <em>Codigo 1
+            <img src="code02.PNG" alt="Icono El Proyecto">
+            Codigo 2
+            <img src="code03.PNG" alt="Icono El Proyecto">
+            Codigo 3</p></em>
+        </article>
+        <article id="diseno-db">
+            <h3>Codigo en Cansat</h3>
+            <p><img src="cod01.PNG" alt="Icono El Proyecto">
+            <em>Codigo 1
+            <img src="cod02.PNG" alt="Icono El Proyecto">
+            Codigo 2
+            <img src="cod03.PNG" alt="Icono El Proyecto">
+            Codigo 3</p></em>
+            </article>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ITE Ensenada. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
